@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register Form</title>
+</head>
+<body>
+
+  <form action="/register" method="POST">
+    <fieldset>
+      <legend>ข้อมูลส่วนตัว</legend>
+
+      <label for="firstname">ชื่อจริง:</label>
+      <input type="text" id="firstname" name="firstname" required />
+      &nbsp;&nbsp;
+
+      <label for="lastname">นามสกุล:</label>
+      <input type="text" id="lastname" name="lastname" required />
+      <br /><br />
+
+      <label for="email">อีเมล:</label>
+      <input type="email" id="email" name="email" required />
+      &nbsp;&nbsp;
+
+      <label for="birthdate">วันเกิด:</label>
+      <input type="date" id="birthdate" name="birthdate" required />
+      <br /><br />
+
+      <label>เพศ:</label>
+      <input type="radio" id="male" name="gender" value="ชาย" required />
+      <label for="male">ชาย</label>
+
+      <input type="radio" id="female" name="gender" value="หญิง" required />
+      <label for="female">หญิง</label>
+
+      <input type="radio" id="other" name="gender" value="อื่นๆ" required />
+      <label for="other">อื่นๆ</label>
+      <br /><br />
+
+      <label for="country">ประเทศ:</label>
+      <select id="country" name="country">
+        <option value="">-- เลือกประเทศ --</option>
+        <option value="ไทย">ไทย</option>
+        <option value="สหรัฐอเมริกา">สหรัฐอเมริกา</option>
+        <option value="อังกฤษ">เกาหลีใต้</option>
+        <option value="รัสเซีย">รัสเซีย</option>
+      </select>
+      <br /><br />
+
+      <label for="message">ข้อมูลเพิ่มเติม:</label><br />
+      <textarea id="message" name="message" cols="50" rows="5"></textarea>
+      <br /><br />
+
+      <input type="checkbox" id="agree" name="agree" required />
+      <label for="agree">ฉันยอมรับเงื่อนไขในการใช้บริการ</label>
+      <br /><br />
+
+    </fieldset>
+
+    <button type="submit">ส่ง</button>
+    <button type="reset">ยกเลิก</button>
+  </form>
+
+</body>
+</html>
